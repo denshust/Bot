@@ -9,7 +9,7 @@ from typing import Dict, Any, List
 
 # ========== Налаштування ==========
 API_TOKEN = os.getenv("TOKEN")
-ADMIN_ID = os.getenv("TelegramID")    # заміни на свій Telegram ID (@userinfobot допоможе)
+ADMIN_ID = int(os.getenv("TelegramID", "0"))    # заміни на свій Telegram ID (@userinfobot допоможе)
 
 POLL_INTERVAL = 1.0  # сек між викликами getUpdates якщо немає результатів
 MAPPING_FILE = "mapping.json"
